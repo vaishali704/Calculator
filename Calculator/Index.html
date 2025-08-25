@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="Calculator">
+    <h1>Calculator</h1>
+    
+    <!-- FIXED: Removed space and id name issue -->
+    <input type="text" id="input" placeholder="Expression" readonly />
+    
+    <!-- FIXED: Use a single class and avoid multiple classList errors -->
+    <div class="result-show">RESULT</div>
+
+    <div class="button">
+      <button class="color seven">7</button>
+      <button class="color eight">8</button>
+      <button class="color nine">9</button>
+      <button class="color2 divide">/</button><br/>
+
+      <button class="color four">4</button>
+      <button class="color five">5</button>
+      <button class="color six">6</button>
+      <button class="color2 multiply">*</button><br/>
+
+      <button class="color one">1</button>
+      <button class="color two">2</button>
+      <button class="color three">3</button>
+      <button class="color2 percentage">%</button><br/>
+
+      <button class="color zero">0</button>
+      <button class="color2 minus">-</button>
+      <button class="color2 plus">+</button><br/>
+
+      <button class="clear">C</button>
+      <button class="result-button">Result</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
